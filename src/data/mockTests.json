@@ -1,0 +1,92 @@
+[
+  {
+    "id": "initial-test",
+    "title": "Initial Test",
+    "description": "A mixed practice test covering aptitude, English, mathematics and general knowledge.",
+    "durationSeconds": 600,
+    "questions": [
+      { "subject": "Intelligence", "prompt": "What number comes next: 2, 4, 8, 16, ...?", "options": ["24", "30", "32", "36"], "answer": 2 },
+      { "subject": "English", "prompt": "Choose the closest meaning of “rapid”.", "options": ["Quick", "Quiet", "Careful", "Distant"], "answer": 0 },
+      { "subject": "Maths", "prompt": "What is 15% of 200?", "options": ["20", "30", "35", "40"], "answer": 1 },
+      { "subject": "General Knowledge", "prompt": "What is the capital city of Pakistan?", "options": ["Lahore", "Karachi", "Peshawar", "Islamabad"], "answer": 3 },
+      { "subject": "Intelligence", "prompt": "Hand is to glove as foot is to ...", "options": ["Sock", "Hat", "Shoe", "Belt"], "answer": 2 },
+      { "subject": "English", "prompt": "Choose the opposite of “expand”.", "options": ["Increase", "Contract", "Extend", "Enlarge"], "answer": 1 },
+      { "subject": "Maths", "prompt": "What is three quarters of 80?", "options": ["60", "65", "55", "70"], "answer": 0 },
+      { "subject": "General Knowledge", "prompt": "Which is the largest ocean on Earth?", "options": ["Atlantic", "Indian", "Arctic", "Pacific"], "answer": 3 },
+      { "subject": "Intelligence", "prompt": "Which item does not belong with the others?", "options": ["Triangle", "Circle", "Square", "Cube"], "answer": 3 },
+      { "subject": "Maths", "prompt": "What is 12 × 12?", "options": ["124", "142", "144", "164"], "answer": 2 }
+    ]
+  },
+  {
+    "id": "english",
+    "title": "English Test",
+    "description": "Practise grammar, vocabulary, sentence structure and reading skills.",
+    "durationSeconds": 600,
+    "questions": [
+      { "subject": "English", "prompt": "Choose the correctly spelled word.", "options": ["Accomodate", "Acommodate", "Accommodate", "Acomodate"], "answer": 2 },
+      { "subject": "English", "prompt": "Choose the closest meaning of “brief”.", "options": ["Short", "Bright", "Loud", "Late"], "answer": 0 },
+      { "subject": "English", "prompt": "Complete the sentence: She ___ to class every day.", "options": ["go", "goes", "going", "gone"], "answer": 1 },
+      { "subject": "English", "prompt": "What is the plural of “analysis”?", "options": ["Analysises", "Analysis", "Analyses", "Analys"], "answer": 2 },
+      { "subject": "English", "prompt": "Choose the opposite of “generous”.", "options": ["Kind", "Giving", "Helpful", "Stingy"], "answer": 3 },
+      { "subject": "English", "prompt": "Choose the correct article: He is ___ honest student.", "options": ["a", "an", "the", "no article"], "answer": 1 },
+      { "subject": "English", "prompt": "Which word is a noun?", "options": ["Courage", "Courageous", "Bravely", "Encourage"], "answer": 0 },
+      { "subject": "English", "prompt": "Choose the correctly punctuated sentence.", "options": ["Where are you going.", "Where are you going!", "Where are you going?", "Where are you going,"], "answer": 2 },
+      { "subject": "English", "prompt": "Complete the sentence: They have lived here ___ 2020.", "options": ["for", "since", "at", "from"], "answer": 1 },
+      { "subject": "English", "prompt": "Choose the closest meaning of “assist”.", "options": ["Delay", "Refuse", "Forget", "Help"], "answer": 3 }
+    ]
+  },
+  {
+    "id": "maths",
+    "title": "Maths Test",
+    "description": "Review arithmetic, percentages, algebra and geometry fundamentals.",
+    "durationSeconds": 600,
+    "questions": [
+      { "subject": "Maths", "prompt": "What is 48 ÷ 6?", "options": ["6", "7", "8", "9"], "answer": 2 },
+      { "subject": "Maths", "prompt": "What is 25% of 80?", "options": ["15", "20", "25", "30"], "answer": 1 },
+      { "subject": "Maths", "prompt": "Solve for x: x + 7 = 15.", "options": ["6", "7", "8", "9"], "answer": 2 },
+      { "subject": "Maths", "prompt": "What is the area of a rectangle 5 cm long and 4 cm wide?", "options": ["9 cm²", "18 cm²", "20 cm²", "25 cm²"], "answer": 2 },
+      { "subject": "Maths", "prompt": "What is 3² + 4²?", "options": ["7", "12", "24", "25"], "answer": 3 },
+      { "subject": "Maths", "prompt": "What is the next prime number after 7?", "options": ["8", "9", "10", "11"], "answer": 3 },
+      { "subject": "Maths", "prompt": "How many degrees are in a right angle?", "options": ["45", "90", "120", "180"], "answer": 1 },
+      { "subject": "Maths", "prompt": "What is 2/5 of 50?", "options": ["10", "15", "20", "25"], "answer": 2 },
+      { "subject": "Maths", "prompt": "Solve for y: 3y = 27.", "options": ["6", "8", "9", "12"], "answer": 2 },
+      { "subject": "Maths", "prompt": "What is the perimeter of a square with side length 6 cm?", "options": ["12 cm", "18 cm", "24 cm", "36 cm"], "answer": 2 }
+    ]
+  },
+  {
+    "id": "general-knowledge",
+    "title": "General Knowledge Test",
+    "description": "Test your knowledge of geography, science, history and Pakistan.",
+    "durationSeconds": 600,
+    "questions": [
+      { "subject": "General Knowledge", "prompt": "Which planet is known as the Red Planet?", "options": ["Venus", "Mars", "Jupiter", "Mercury"], "answer": 1 },
+      { "subject": "General Knowledge", "prompt": "What is the chemical symbol for water?", "options": ["CO₂", "O₂", "H₂O", "NaCl"], "answer": 2 },
+      { "subject": "General Knowledge", "prompt": "In which year did Pakistan become independent?", "options": ["1940", "1945", "1947", "1956"], "answer": 2 },
+      { "subject": "General Knowledge", "prompt": "Which is the largest continent by area?", "options": ["Africa", "Asia", "Europe", "South America"], "answer": 1 },
+      { "subject": "General Knowledge", "prompt": "What is the national language of Pakistan?", "options": ["Punjabi", "English", "Sindhi", "Urdu"], "answer": 3 },
+      { "subject": "General Knowledge", "prompt": "Which gas do plants absorb from the atmosphere?", "options": ["Oxygen", "Carbon dioxide", "Nitrogen", "Hydrogen"], "answer": 1 },
+      { "subject": "General Knowledge", "prompt": "How many sides does a hexagon have?", "options": ["Five", "Six", "Seven", "Eight"], "answer": 1 },
+      { "subject": "General Knowledge", "prompt": "Which instrument measures temperature?", "options": ["Barometer", "Compass", "Thermometer", "Telescope"], "answer": 2 },
+      { "subject": "General Knowledge", "prompt": "Which is the largest planet in our solar system?", "options": ["Earth", "Saturn", "Neptune", "Jupiter"], "answer": 3 },
+      { "subject": "General Knowledge", "prompt": "What is the process by which plants make food using sunlight?", "options": ["Respiration", "Photosynthesis", "Evaporation", "Digestion"], "answer": 1 }
+    ]
+  },
+  {
+    "id": "intelligence",
+    "title": "Intelligence Test",
+    "description": "Build speed and accuracy with patterns, sequences and logical reasoning.",
+    "durationSeconds": 600,
+    "questions": [
+      { "subject": "Intelligence", "prompt": "What number comes next: 5, 10, 15, 20, ...?", "options": ["22", "24", "25", "30"], "answer": 2 },
+      { "subject": "Intelligence", "prompt": "Which item does not belong?", "options": ["Apple", "Banana", "Carrot", "Mango"], "answer": 2 },
+      { "subject": "Intelligence", "prompt": "If all roses are flowers, which statement must be true?", "options": ["All flowers are roses", "Roses are flowers", "No roses are flowers", "All plants are roses"], "answer": 1 },
+      { "subject": "Intelligence", "prompt": "What letter comes next: A, C, E, G, ...?", "options": ["H", "I", "J", "K"], "answer": 1 },
+      { "subject": "Intelligence", "prompt": "A is taller than B. B is taller than C. Who is shortest?", "options": ["A", "B", "C", "Cannot tell"], "answer": 2 },
+      { "subject": "Intelligence", "prompt": "What number completes the pattern: 1, 4, 9, 16, ...?", "options": ["20", "24", "25", "36"], "answer": 2 },
+      { "subject": "Intelligence", "prompt": "Book is to reading as fork is to ...", "options": ["Drawing", "Eating", "Writing", "Sleeping"], "answer": 1 },
+      { "subject": "Intelligence", "prompt": "If today is Tuesday, what day will it be in three days?", "options": ["Thursday", "Friday", "Saturday", "Sunday"], "answer": 1 },
+      { "subject": "Intelligence", "prompt": "Which number is different from the others?", "options": ["2", "3", "5", "9"], "answer": 3 },
+      { "subject": "Intelligence", "prompt": "A clock shows 3:00. What is the angle between its hands?", "options": ["45°", "60°", "90°", "180°"], "answer": 2 }
+    ]
+  }
+]

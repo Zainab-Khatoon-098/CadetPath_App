@@ -1,0 +1,88 @@
+{
+  "Army": [
+    {
+      "id": "pma-long-course",
+      "title": "PMA Long Course",
+      "shortDescription": "Officer training entry for candidates pursuing a regular commission in the Pakistan Army.",
+      "eligibility": "Pakistani citizens who meet the current PMA entry criteria.",
+      "ageRange": "Approximate range: 17–22 years, varying by education category.",
+      "educationRequirement": "Intermediate or equivalent; required subjects and marks depend on the entry category."
+    },
+    {
+      "id": "lady-cadet-course",
+      "title": "Lady Cadet Course (LCC)",
+      "shortDescription": "Specialist officer entry for women graduates in disciplines announced for the intake.",
+      "eligibility": "Women who are Pakistani citizens and meet the advertised specialist discipline criteria.",
+      "ageRange": "Approximate range: up to 28 years; check the current course advertisement.",
+      "educationRequirement": "Relevant bachelor's or master's degree in a discipline listed for the intake."
+    },
+    {
+      "id": "technical-cadet-course",
+      "title": "Technical Cadet Course (TCC)",
+      "shortDescription": "Technical officer entry with academic preparation for engineering-related training.",
+      "eligibility": "Pakistani citizens who meet the current technical entry criteria.",
+      "ageRange": "Approximate range: 17–21 years, varying by education category.",
+      "educationRequirement": "FSc Pre-Engineering or equivalent with the required science subjects and marks."
+    }
+  ],
+  "Navy": [
+    {
+      "id": "permanent-commission-executive",
+      "title": "Permanent Commission Executive",
+      "shortDescription": "Executive branch entry for candidates aiming to serve in operational roles at sea.",
+      "eligibility": "Pakistani citizens who meet the current PN Cadet executive branch criteria.",
+      "ageRange": "Approximate range: 16½–21 years for intermediate-based entry.",
+      "educationRequirement": "FSc Pre-Engineering or an accepted equivalent with the required subject combination."
+    },
+    {
+      "id": "short-service-commission-education",
+      "title": "Short Service Commission in Education",
+      "shortDescription": "Specialist commission route for qualified candidates in advertised education disciplines.",
+      "eligibility": "Pakistani citizens with qualifications matching the advertised education specializations.",
+      "ageRange": "Approximate range: 18–30 years; varies by specialization and intake.",
+      "educationRequirement": "Relevant master's degree or equivalent qualification in an advertised subject."
+    },
+    {
+      "id": "short-service-commission-law",
+      "title": "Short Service Commission in Law",
+      "shortDescription": "Specialist commission route for candidates with a legal education and relevant credentials.",
+      "eligibility": "Pakistani citizens who meet the advertised legal qualifications and professional criteria.",
+      "ageRange": "Approximate range: 18–30 years; confirm the current intake notice.",
+      "educationRequirement": "LLB or other law qualification as specified in the current advertisement."
+    },
+    {
+      "id": "short-service-commission-it",
+      "title": "Short Service Commission in IT",
+      "shortDescription": "Specialist commission route for candidates in information technology disciplines.",
+      "eligibility": "Pakistani citizens with qualifications matching the advertised IT specializations.",
+      "ageRange": "Approximate range: 18–30 years; varies by specialization and intake.",
+      "educationRequirement": "Relevant degree in computer science, information technology or a listed related field."
+    }
+  ],
+  "Air Force": [
+    {
+      "id": "gd-p",
+      "title": "GD(P)",
+      "shortDescription": "General Duty Pilot entry preparation for candidates pursuing a flying career.",
+      "eligibility": "Pakistani citizens who meet the current PAF flying branch and medical criteria.",
+      "ageRange": "Approximate range: 16–22 years, depending on the advertised qualification route.",
+      "educationRequirement": "FSc or equivalent with required science subjects and marks as listed for the intake."
+    },
+    {
+      "id": "engineering",
+      "title": "Engineering",
+      "shortDescription": "Engineering branch entry preparation for candidates with relevant technical studies.",
+      "eligibility": "Pakistani citizens who meet the current PAF engineering branch criteria.",
+      "ageRange": "Approximate range: 16–23 years, depending on the advertised course.",
+      "educationRequirement": "FSc Pre-Engineering or an accepted engineering qualification with required subjects."
+    },
+    {
+      "id": "administration",
+      "title": "Administration",
+      "shortDescription": "Administration branch preparation for candidates interested in officer support roles.",
+      "eligibility": "Pakistani citizens who meet the current PAF administration branch criteria.",
+      "ageRange": "Approximate range: 16–23 years, depending on the advertised course.",
+      "educationRequirement": "Intermediate or a relevant bachelor's degree, as specified for the intake."
+    }
+  ]
+}

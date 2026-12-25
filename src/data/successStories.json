@@ -1,0 +1,90 @@
+[
+  {
+    "name": "Alisha Zehra",
+    "city": "Lahore",
+    "force": "Army",
+    "entryBadge": "LADY CADET COURSE",
+    "stageCleared": "Cleared final medical",
+    "resultDate": "October 2026",
+    "course": "LCC Officer Preparation",
+    "avatarColor": "#9b5b45",
+    "quote": "I built a steady study routine through the LCC Officer Preparation course at Shaheen Forces Prep Academy. The weekly practice helped me feel ready for each selection stage."
+  },
+  {
+    "name": "Ahmed Raza",
+    "city": "Rawalpindi",
+    "force": "Army",
+    "entryBadge": "PMA LONG COURSE",
+    "stageCleared": "Recommended at ISSB",
+    "resultDate": "September 2026",
+    "course": "PMA Long Course",
+    "avatarColor": "#355f52",
+    "quote": "I strengthened my reasoning and group discussion skills in the PMA Long Course at Shaheen Forces Prep Academy. The structured practice helped me stay composed at ISSB."
+  },
+  {
+    "name": "Hira Malik",
+    "city": "Karachi",
+    "force": "Air Force",
+    "entryBadge": "PAF EDUCATION BRANCH",
+    "stageCleared": "Initial test passed",
+    "resultDate": "August 2026",
+    "course": "PAF Administration Preparation",
+    "avatarColor": "#536b92",
+    "quote": "I improved my English and aptitude through the PAF Administration Preparation course at Shaheen Forces Prep Academy. The focused revision gave me confidence on test day."
+  },
+  {
+    "name": "Usman Tariq",
+    "city": "Multan",
+    "force": "Army",
+    "entryBadge": "TECHNICAL CADET COURSE",
+    "stageCleared": "Cleared final medical",
+    "resultDate": "June 2026",
+    "course": "Technical Cadet Course Preparation",
+    "avatarColor": "#87623f",
+    "quote": "I refreshed my physics and mathematics with the Technical Cadet Course Preparation course at Shaheen Forces Prep Academy. The timed exercises helped me identify what to review before each test."
+  },
+  {
+    "name": "Maryam Siddiqui",
+    "city": "Islamabad",
+    "force": "Air Force",
+    "entryBadge": "PAF ENGINEERING BRANCH",
+    "stageCleared": "Initial test passed",
+    "resultDate": "April 2026",
+    "course": "PAF Engineering Preparation",
+    "avatarColor": "#76548c",
+    "quote": "I worked through core science topics in the PAF Engineering Preparation course at Shaheen Forces Prep Academy. The clear explanations helped me approach the aptitude test with confidence."
+  },
+  {
+    "name": "Bilal Hussain",
+    "city": "Peshawar",
+    "force": "Navy",
+    "entryBadge": "PN CADET ENTRY",
+    "stageCleared": "Recommended at ISSB",
+    "resultDate": "February 2026",
+    "course": "PN Cadet Entry",
+    "avatarColor": "#375f79",
+    "quote": "I practised clear communication in the PN Cadet Entry course at Shaheen Forces Prep Academy. The group activities helped me share my ideas and listen carefully."
+  },
+  {
+    "name": "Zain Abbas",
+    "city": "Faisalabad",
+    "force": "Air Force",
+    "entryBadge": "PAF COMMISSIONED ENTRY",
+    "stageCleared": "Initial test passed",
+    "resultDate": "November 2025",
+    "course": "PAF Commissioned",
+    "avatarColor": "#a34f66",
+    "quote": "I made a realistic revision plan in the PAF Commissioned course at Shaheen Forces Prep Academy. Regular practice helped me improve my timing and accuracy."
+  },
+  {
+    "name": "Fatima Noor",
+    "city": "Quetta",
+    "force": "Navy",
+    "entryBadge": "NAVY EDUCATION BRANCH",
+    "stageCleared": "Cleared final medical",
+    "resultDate": "May 2025",
+    "course": "Navy Education SSC Preparation",
+    "avatarColor": "#537c68",
+    "quote": "I reviewed subject knowledge and interview skills in the Navy Education SSC Preparation course at Shaheen Forces Prep Academy. The supportive sessions helped me prepare one step at a time."
+  }
+]

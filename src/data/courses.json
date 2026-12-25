@@ -1,0 +1,122 @@
+[
+  {
+    "id": "pma-long-course",
+    "title": "PMA Long Course",
+    "force": "Army",
+    "entryType": "PMA Long Course",
+    "duration": "12 weeks",
+    "fee": 45000,
+    "summary": "Build confidence across the initial tests, ISSB preparation and interview practice.",
+    "syllabus": ["Verbal and non-verbal intelligence", "Mathematics, English and general knowledge", "ISSB group discussion and planning exercises", "Interview preparation and mock assessments"],
+    "instructor": "Amina Saleem",
+    "instructorTitle": "Senior Army entry preparation instructor"
+  },
+  {
+    "id": "pn-cadet-entry",
+    "title": "PN Cadet Entry",
+    "force": "Navy",
+    "entryType": "Permanent Commission Executive",
+    "duration": "10 weeks",
+    "fee": 42000,
+    "summary": "Strengthen core academics and selection readiness for the PN Cadet executive entry route.",
+    "syllabus": ["Mathematics and physics revision", "English and general knowledge", "Intelligence test strategies", "Interview and ISSB practice"],
+    "instructor": "Sana Farooq",
+    "instructorTitle": "Navy entry preparation instructor"
+  },
+  {
+    "id": "paf-commissioned",
+    "title": "PAF Commissioned",
+    "force": "Air Force",
+    "entryType": "GD(P)",
+    "duration": "10 weeks",
+    "fee": 44000,
+    "summary": "Prepare for aptitude and academic assessments with a focused weekly study plan.",
+    "syllabus": ["Verbal and non-verbal intelligence", "Physics and mathematics fundamentals", "English comprehension", "Interview and selection guidance"],
+    "instructor": "Kamran Ali",
+    "instructorTitle": "Air Force aptitude and academics instructor"
+  },
+  {
+    "id": "army-lcc-preparation",
+    "title": "LCC Officer Preparation",
+    "force": "Army",
+    "entryType": "Lady Cadet Course (LCC)",
+    "duration": "8 weeks",
+    "fee": 39000,
+    "summary": "Prepare for specialist graduate entry with subject review, aptitude practice and interview coaching.",
+    "syllabus": ["Verbal and non-verbal intelligence", "Discipline-specific knowledge review", "Current affairs and communication", "Interview and selection practice"],
+    "instructor": "Fahad Qureshi",
+    "instructorTitle": "Graduate officer entry preparation instructor"
+  },
+  {
+    "id": "army-technical-cadet",
+    "title": "Technical Cadet Course Preparation",
+    "force": "Army",
+    "entryType": "Technical Cadet Course (TCC)",
+    "duration": "10 weeks",
+    "fee": 41000,
+    "summary": "Refresh science fundamentals and practise technical aptitude and selection assessments.",
+    "syllabus": ["Physics and mathematics revision", "English and intelligence practice", "Technical aptitude exercises", "Interview preparation"],
+    "instructor": "Kamran Ali",
+    "instructorTitle": "Technical entry preparation instructor"
+  },
+  {
+    "id": "navy-ssc-education",
+    "title": "Navy Education SSC Preparation",
+    "force": "Navy",
+    "entryType": "Short Service Commission in Education",
+    "duration": "8 weeks",
+    "fee": 37000,
+    "summary": "Review education-specialist subjects and prepare for aptitude and interview stages.",
+    "syllabus": ["Subject-specific knowledge review", "Verbal and non-verbal intelligence", "Teaching and communication practice", "Interview preparation"],
+    "instructor": "Fahad Qureshi",
+    "instructorTitle": "Navy specialist entry preparation instructor"
+  },
+  {
+    "id": "navy-ssc-law",
+    "title": "Navy Law SSC Preparation",
+    "force": "Navy",
+    "entryType": "Short Service Commission in Law",
+    "duration": "8 weeks",
+    "fee": 37000,
+    "summary": "Prepare for specialist legal entry with structured knowledge review and interview practice.",
+    "syllabus": ["Legal fundamentals review", "English and current affairs", "Intelligence test practice", "Interview and communication practice"],
+    "instructor": "Amina Saleem",
+    "instructorTitle": "Navy law entry preparation instructor"
+  },
+  {
+    "id": "navy-ssc-it",
+    "title": "Navy IT SSC Preparation",
+    "force": "Navy",
+    "entryType": "Short Service Commission in IT",
+    "duration": "8 weeks",
+    "fee": 38000,
+    "summary": "Review core IT concepts and practise aptitude tests for specialist commission entry.",
+    "syllabus": ["Computer science and IT fundamentals", "Logical reasoning and intelligence", "English and current affairs", "Interview preparation"],
+    "instructor": "Sana Farooq",
+    "instructorTitle": "Technology entry preparation instructor"
+  },
+  {
+    "id": "paf-engineering-preparation",
+    "title": "PAF Engineering Preparation",
+    "force": "Air Force",
+    "entryType": "Engineering",
+    "duration": "10 weeks",
+    "fee": 42000,
+    "summary": "Strengthen engineering fundamentals and selection test readiness for PAF technical entry.",
+    "syllabus": ["Physics and mathematics revision", "Engineering aptitude practice", "English and intelligence tests", "Interview and selection guidance"],
+    "instructor": "Kamran Ali",
+    "instructorTitle": "Air Force engineering preparation instructor"
+  },
+  {
+    "id": "paf-administration-preparation",
+    "title": "PAF Administration Preparation",
+    "force": "Air Force",
+    "entryType": "Administration",
+    "duration": "8 weeks",
+    "fee": 36000,
+    "summary": "Build aptitude, communication and interview skills for PAF administration branch selection.",
+    "syllabus": ["Verbal and non-verbal intelligence", "English and general knowledge", "Communication and interview skills", "Timed mock assessments"],
+    "instructor": "Fahad Qureshi",
+    "instructorTitle": "Air Force administration preparation instructor"
+  }
+]
